@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>หาพันธมิตรทำธุรกิจ</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            background-color: #f9f9f9;
+            color: #333;
+        }
+        header {
+            background: linear-gradient(90deg, #0066cc, #00aaff);
+            color: white;
+            padding: 20px 50px;
+            text-align: center;
+        }
+        nav {
+            margin-top: 10px;
+        }
+        nav a {
+            color: white;
+            margin: 0 15px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+        section {
+            padding: 50px;
+            max-width: 1000px;
+            margin: auto;
+        }
+        .hero {
+            text-align: center;
+            padding: 80px 20px;
+            background: url('https://images.unsplash.com/photo-1521737604893-d14cc237f11d') center/cover;
+            color: white;
+            border-radius: 10px;
+        }
+        .cta-button {
+            display: inline-block;
+            padding: 15px 30px;
+            background-color: #ff6600;
+            color: white;
+            border-radius: 30px;
+            text-decoration: none;
+            font-weight: bold;
+            margin-top: 20px;
+        }
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 20px;
+        }
+        .card {
+            background: white;
+            border-radius: 10px;
+            padding: 20px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+        }
+        footer {
+            background-color: #222;
+            color: white;
+            text-align: center;
+            padding: 20px;
+            margin-top: 50px;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>ร่วมสร้างอนาคตกับเรา</h1>
+        <nav>
+            <a href="#about">เกี่ยวกับเรา</a>
+            <a href="#opportunities">โอกาสร่วมธุรกิจ</a>
+            <a href="#portfolio">ผลงาน</a>
+            <a href="#contact">ติดต่อ</a>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <h2>มองหาพันธมิตรที่พร้อมเติบโตไปด้วยกัน</h2>
+        <p>ธุรกิจของเรามุ่งมั่นสร้างโอกาสและความสำเร็จร่วมกัน</p>
+        <a href="#contact" class="cta-button">ติดต่อร่วมงาน</a>
+    </section>
+
+    <section id="about">
+        <h2>เกี่ยวกับเรา</h2>
+        <p>เราเป็นบริษัทที่มุ่งเน้นสร้างความร่วมมือในระยะยาว โดยเน้นความโปร่งใส ความคิดสร้างสรรค์ และความสำเร็จร่วมกัน</p>
+    </section>
+
+    <section id="opportunities">
+        <h2>โอกาสร่วมธุรกิจ</h2>
+        <div class="grid">
+            <div class="card">
+                <h3>การลงทุนร่วม</h3>
+                <p>เปิดโอกาสให้พันธมิตรร่วมลงทุนในโครงการที่มีศักยภาพสูง</p>
+            </div>
+            <div class="card">
+                <h3>การพัฒนาโครงการ</h3>
+                <p>ร่วมพัฒนาผลิตภัณฑ์และบริการใหม่ ๆ เพื่อขยายตลาด</p>
+            </div>
+            <div class="card">
+                <h3>การตลาดและการขาย</h3>
+                <p>สร้างเครือข่ายการขายและทำการตลาดร่วมกัน</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="portfolio">
+        <h2>ผลงานที่ผ่านมา</h2>
+        <div class="grid">
+            <div class="card">โปรเจ็กต์ A - ขยายธุรกิจในเอเชีย</div>
+            <div class="card">โปรเจ็กต์ B - เปิดตัวผลิตภัณฑ์ใหม่</div>
+            <div class="card">โปรเจ็กต์ C - ความร่วมมือกับพันธมิตรระดับโลก</div>
+        </div>
+    </section>
+
+    <section id="contact">
+        <h2>ติดต่อเรา</h2>
+        <form>
+            <input type="text" placeholder="ชื่อของคุณ" required style="width:100%; padding:10px; margin-bottom:10px;">
+            <input type="email" placeholder="อีเมล" required style="width:100%; padding:10px; margin-bottom:10px;">
+            <textarea placeholder="ข้อความ" required style="width:100%; padding:10px; margin-bottom:10px;"></textarea>
+            <button type="submit" class="cta-button">ส่งข้อความ</button>
+        </form>
+    </section>
+
+    <footer>
+        <p>&copy; 2025 ธุรกิจของเรา - ร่วมเติบโตไปด้วยกัน</p>
+    </footer>
+</body>
+</html>
